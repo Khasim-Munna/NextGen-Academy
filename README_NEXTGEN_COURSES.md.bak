@@ -1,0 +1,55 @@
+# NextGen Academy — Professional Courses Workspace
+
+This build adds a dedicated, project-first course experience while preserving the existing NextGen Academy pages.
+
+## Run on Windows / VS Code
+
+Open **this folder** (the folder containing `package.json`) in VS Code. Do not open an outer ZIP folder.
+
+```powershell
+npm install
+npm run dev
+```
+
+Then open the Vite URL, normally `http://localhost:5173/`.
+
+## Frontend learning experience
+
+Frontend Development is split into independent tracks: **HTML, CSS and JavaScript**. Students can start any track without completing another track first.
+
+Every lesson follows:
+
+1. Theory + guided example
+2. 5-question MCQ
+3. Hands-on coding challenge
+4. Live browser preview for frontend work
+5. Review + saved progress
+
+The course overview shows modules, lessons, progress percentage and activity/problem counts. Progress is stored locally until the backend is connected.
+
+## Project workspace
+
+Portfolio/project lessons use a professional split workspace: editor on the left and a live browser preview on the right. HTML, CSS and JavaScript are previewed in-browser so students can see their project taking shape while they code.
+
+## Editor
+
+The editor includes language-aware autocomplete. For example, typing `sta` in CSS/JavaScript/C++/Java can surface `static` where applicable. HTML tag keywords are also included.
+
+## Appearance
+
+The navbar supports **Light, Dark and System** appearance modes. The preference is saved in local storage.
+
+## Frontend lesson content update
+
+The Frontend Development learning experience now uses topic-specific lesson packs for all 180 lessons:
+- HTML: 20 modules / 80 lessons
+- CSS: 12 modules / 48 lessons
+- JavaScript: 13 modules / 52 lessons
+- 5 topic-aware MCQs per lesson (900 total)
+- 1 focused coding challenge per lesson (180 total)
+- Short editable starter code to reduce beginner typing friction
+- Live HTML/CSS/JavaScript preview in the coding lab
+- Backend dataset: `backend/data/frontendLessons.json`
+- Backend endpoint: `GET /api/learning/frontend/lessons/:track`
+
+The course overview aggregates HTML/CSS/JavaScript progress and displays percentage, lessons and learning activities.

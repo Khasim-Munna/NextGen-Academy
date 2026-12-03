@@ -1,0 +1,2421 @@
+[
+  {
+    "id": "cse-dsa-mastery",
+    "title": "Data Structures & Algorithms in C++ / Java",
+    "category": "cse",
+    "categoryLabel": "CSE Core",
+    "difficulty": "Intermediate",
+    "level": "2nd - 3rd Year",
+    "rating": 4.9,
+    "enrolledCount": 14200,
+    "duration": "48 Hours",
+    "lessonsCount": 15,
+    "hasMCQ": true,
+    "hasPractice": true,
+    "hasTheory": true,
+    "featured": true,
+    "instructor": "Dr. Alok Verma (Ex-IITD, Google SWE)",
+    "shortDesc": "Master Trees, Graphs, Dynamic Programming, and Big-O analysis with 150+ curated interview problems.",
+    "overview": "This course is the definitive guide to mastering algorithmic problem solving for university exams, technical interviews, and competitive programming.",
+    "tags": [
+      "Algorithms",
+      "Data Structures",
+      "C++",
+      "Java",
+      "FAANG Prep"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Time & Space Complexity Analysis",
+        "lessons": [
+          "Asymptotic Notations",
+          "Master Theorem",
+          "Recurrence Relations",
+          "Space Complexity Analysis"
+        ]
+      },
+      {
+        "title": "Module 2: Advanced Linear Structures",
+        "lessons": [
+          "Doubly & Circular Linked Lists",
+          "Monotonic Stacks & Queues",
+          "LRU Cache Implementation"
+        ]
+      },
+      {
+        "title": "Module 3: Non-Linear Structures",
+        "lessons": [
+          "Binary Search Trees",
+          "AVL & Red-Black Trees",
+          "Trie & Prefix Trees",
+          "Segment Trees"
+        ]
+      },
+      {
+        "title": "Module 4: Dynamic Programming & Graphs",
+        "lessons": [
+          "0/1 Knapsack Pattern",
+          "Longest Common Subsequence",
+          "Dijkstra & Floyd-Warshall",
+          "Topological Sort"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ece-digital-circuits",
+    "title": "Digital Logic Design & Verilog HDL",
+    "category": "ece",
+    "categoryLabel": "ECE Core",
+    "difficulty": "Beginner to Intermediate",
+    "level": "2nd Year",
+    "rating": 4.8,
+    "enrolledCount": 8900,
+    "duration": "36 Hours",
+    "lessonsCount": 11,
+    "hasMCQ": true,
+    "hasPractice": true,
+    "hasTheory": true,
+    "featured": true,
+    "instructor": "Prof. Priya Nair (VLSI Research Lead)",
+    "shortDesc": "From Boolean algebra and Karnaugh maps to FSM synthesis and FPGA programming in Verilog.",
+    "overview": "Understand how digital microprocessors think at the gate level. Build combinational and sequential logic circuits with practical industry HDL simulations.",
+    "tags": [
+      "Digital Electronics",
+      "Verilog",
+      "FPGA",
+      "ECE",
+      "Hardware"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Boolean Algebra & Logic Simplification",
+        "lessons": [
+          "Boolean Theorems",
+          "K-Map 4/5 Variables",
+          "Quine-McCluskey Method",
+          "Hazard Detection"
+        ]
+      },
+      {
+        "title": "Module 2: Combinational Circuit Design",
+        "lessons": [
+          "Carry Lookahead Adders",
+          "Multiplexers & Decoders",
+          "ALU Architecture",
+          "Verilog Behavioral Modeling"
+        ]
+      },
+      {
+        "title": "Module 3: Sequential Circuits & FSMs",
+        "lessons": [
+          "Flip-Flops Timing & Setup/Hold",
+          "Mealy & Moore State Machines",
+          "Counters & Shift Registers"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prog-modern-python",
+    "title": "Modern Python for Engineers & AI",
+    "category": "programming",
+    "categoryLabel": "Programming",
+    "difficulty": "Beginner",
+    "level": "All Engineering Branches",
+    "rating": 4.95,
+    "enrolledCount": 22100,
+    "duration": "30 Hours",
+    "lessonsCount": 12,
+    "hasMCQ": true,
+    "hasPractice": true,
+    "hasTheory": true,
+    "featured": true,
+    "instructor": "Arjun Mehta (Lead AI Architect)",
+    "shortDesc": "Practical Python from ground zero to NumPy, Pandas, OOPs, Automation, and API construction.",
+    "overview": "Build real-world scripting, data processing, and backend skills with modern Python 3.12 idioms and best practices.",
+    "tags": [
+      "Python",
+      "Scripting",
+      "Data Analysis",
+      "OOPs",
+      "Beginner Friendly"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Python Core Essentials",
+        "lessons": [
+          "Data Types & Memory Model",
+          "List/Dict Comprehensions",
+          "Generators & Iterators",
+          "Decorators"
+        ]
+      },
+      {
+        "title": "Module 2: OOP & Design Principles",
+        "lessons": [
+          "Classes & Dunder Methods",
+          "Inheritance & Polymorphism",
+          "Abstract Base Classes",
+          "Error Handling"
+        ]
+      },
+      {
+        "title": "Module 3: Engineering Applications",
+        "lessons": [
+          "NumPy Vectorization",
+          "Pandas DataFrames",
+          "Matplotlib Visualization",
+          "FastAPI Microservices"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gate-cse-comprehensive",
+    "title": "GATE CSE 2026: Complete Strategy & Syllabus",
+    "category": "gate",
+    "categoryLabel": "GATE Prep",
+    "difficulty": "Advanced",
+    "level": "3rd & 4th Year / Aspirants",
+    "rating": 4.92,
+    "enrolledCount": 17800,
+    "duration": "120 Hours",
+    "lessonsCount": 12,
+    "hasMCQ": true,
+    "hasPractice": true,
+    "hasTheory": true,
+    "featured": true,
+    "instructor": "GATE All-India Rank 12 Mentor Panel",
+    "shortDesc": "Complete topic-wise coverage of OS, DBMS, TOC, Compiler Design, CN, COA, Math & Aptitude with 25-year PYQs.",
+    "overview": "Crack GATE CSE with top percentile. Comprehensive theory, standard textbook problem walk-throughs, and topic-wise mock tests.",
+    "tags": [
+      "GATE CSE",
+      "TOC",
+      "OS",
+      "DBMS",
+      "Engineering Math",
+      "PYQ 2000-2025"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Theory of Computation & Compiler Design",
+        "lessons": [
+          "DFA, NFA, Regular Expressions",
+          "Pumping Lemma & CFLs",
+          "Turing Machines & Decidability",
+          "LL(1) & LR Parsing"
+        ]
+      },
+      {
+        "title": "Module 2: Operating Systems & Computer Architecture",
+        "lessons": [
+          "Process Synchronization & Semaphores",
+          "Virtual Memory & Paging",
+          "Pipelining & Hazards",
+          "Cache Coherence"
+        ]
+      },
+      {
+        "title": "Module 3: Database Management Systems",
+        "lessons": [
+          "ER Modeling",
+          "Relational Algebra & SQL",
+          "Normalization BCNF/3NF",
+          "Serializability & Recovery"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gate-ece-signal-mastery",
+    "title": "GATE ECE: Signals, Systems & Communications",
+    "category": "gate",
+    "categoryLabel": "GATE Prep",
+    "difficulty": "Advanced",
+    "level": "3rd & 4th Year / Aspirants",
+    "rating": 4.88,
+    "enrolledCount": 9400,
+    "duration": "85 Hours",
+    "lessonsCount": 6,
+    "hasMCQ": true,
+    "hasPractice": true,
+    "hasTheory": true,
+    "featured": false,
+    "instructor": "Prof. S. R. Raman (Ex-IISc)",
+    "shortDesc": "Master Fourier analysis, Laplace, Z-Transforms, Digital Communications, and Random Processes for GATE ECE.",
+    "overview": "Deep mathematical rigor and problem-solving shortcuts for GATE ECE aspirants targeting PSU jobs and IIT M.Tech seats.",
+    "tags": [
+      "GATE ECE",
+      "Signals & Systems",
+      "DSP",
+      "Analog Comm",
+      "Digital Comm"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Continuous & Discrete Signals",
+        "lessons": [
+          "LTI System Properties",
+          "Convolution & Impulse Response",
+          "Fourier Series & Transforms"
+        ]
+      },
+      {
+        "title": "Module 2: Transforms & Filter Design",
+        "lessons": [
+          "Laplace ROC & Stability",
+          "Z-Transform Analysis",
+          "IIR & FIR Filters"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "found-class-11-12-maths",
+    "title": "Calculus & Algebra Foundation for Engineering",
+    "category": "class-11-12",
+    "categoryLabel": "11th & 12th / Foundation",
+    "difficulty": "Beginner to Intermediate",
+    "level": "Class 11 & 12 / JEE",
+    "rating": 4.9,
+    "enrolledCount": 16300,
+    "duration": "55 Hours",
+    "lessonsCount": 6,
+    "hasMCQ": true,
+    "hasPractice": true,
+    "hasTheory": true,
+    "featured": true,
+    "instructor": "V. Sharma (Senior JEE Math Mentor)",
+    "shortDesc": "Bridge the gap from High School Calculus, Coordinate Geometry & Vectors to 1st-Year University Mathematics.",
+    "overview": "Strong foundation in Differential Calculus, Integral Calculus, Matrices, Determinants, and Vector Algebra with visual intuition.",
+    "tags": [
+      "JEE Math",
+      "Calculus",
+      "Vectors",
+      "Matrices",
+      "Class 11-12"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Limits, Continuity & Differentiability",
+        "lessons": [
+          "Standard Limits & L'Hopital",
+          "Continuity Theorems",
+          "Mean Value Theorems"
+        ]
+      },
+      {
+        "title": "Module 2: Integral Calculus & Differential Equations",
+        "lessons": [
+          "Definite Integrals Properties",
+          "Area Under Curves",
+          "Linear Differential Equations"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "frontend-complete",
+    "title": "Frontend Development: HTML, CSS & JavaScript",
+    "category": "programming",
+    "categoryLabel": "Frontend Development",
+    "difficulty": "Beginner to Advanced",
+    "level": "All Levels",
+    "rating": 5,
+    "enrolledCount": 0,
+    "duration": "100+ Hours",
+    "lessonsCount": 80,
+    "hasMCQ": true,
+    "hasPractice": true,
+    "hasTheory": true,
+    "featured": true,
+    "instructor": "NextGen Academy Curriculum Team",
+    "shortDesc": "Build modern websites from zero with structured theory, MCQs, coding practice, projects and an integrated learning IDE.",
+    "overview": "A project-first frontend pathway created for NextGen Academy. Start with HTML structure and semantics, continue into CSS styling and responsive layouts, then add JavaScript logic, DOM interaction and APIs. Every learning unit follows Theory \u2192 Example \u2192 MCQ \u2192 Coding Challenge \u2192 Review.",
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Responsive Web",
+      "Projects",
+      "Interview Prep"
+    ],
+    "roadmapLabel": "NextGen Frontend Roadmap",
+    "modules": [
+      {
+        "title": "Module 1: Web & HTML Foundations",
+        "lessons": [
+          {
+            "title": "How the Web Works",
+            "summary": "Understand browsers, servers, URLs, HTTP requests and responses before writing HTML.",
+            "points": [
+              "Browser requests a resource from a server",
+              "HTML is the document structure returned to the browser",
+              "A URL identifies a resource on the web"
+            ],
+            "example": "When you open a website, the browser requests HTML, then loads related CSS, JavaScript, fonts and images.",
+            "code": ""
+          },
+          {
+            "title": "What is HTML?",
+            "summary": "HTML is the markup language used to describe the structure and meaning of web content.",
+            "points": [
+              "HTML uses elements and attributes",
+              "HTML5 is the modern HTML standard",
+              "HTML is not a programming language"
+            ],
+            "example": "<h1>NextGen Academy</h1>\n<p>Learn by building.</p>",
+            "code": "<h1>NextGen Academy</h1>\n<p>Learn by building.</p>"
+          },
+          {
+            "title": "HTML Elements & Tags",
+            "summary": "Learn opening tags, closing tags, nesting and empty/void elements.",
+            "points": [
+              "Elements form the document tree",
+              "Elements should be nested correctly",
+              "Void elements such as img and input do not need closing tags"
+            ],
+            "example": "<p>Hello <strong>NextGen</strong></p>",
+            "code": "<p>Hello <strong>NextGen</strong></p>"
+          },
+          {
+            "title": "Create Your First Page",
+            "summary": "Build a valid HTML5 page using the standard document structure.",
+            "points": [
+              "DOCTYPE declares HTML5",
+              "head stores metadata",
+              "body contains page content"
+            ],
+            "example": "<!DOCTYPE html>\n<html>\n<head><title>My Page</title></head>\n<body><h1>Hello</h1></body>\n</html>",
+            "code": "<!DOCTYPE html>\n<html>\n<head><title>My Page</title></head>\n<body><h1>Hello</h1></body>\n</html>"
+          }
+        ]
+      },
+      {
+        "title": "Module 2: Document Structure & Metadata",
+        "lessons": [
+          {
+            "title": "DOCTYPE, html, head and body",
+            "summary": "Understand the four pieces every normal HTML document needs.",
+            "points": [
+              "DOCTYPE is a declaration",
+              "html is the root element",
+              "head contains metadata and body contains visible content"
+            ],
+            "example": "<html lang=\"en\"> ... </html>",
+            "code": ""
+          },
+          {
+            "title": "Title and Metadata",
+            "summary": "Use title and meta elements to describe a page to browsers and search engines.",
+            "points": [
+              "A useful title improves usability",
+              "charset should normally be UTF-8",
+              "viewport metadata supports responsive layouts"
+            ],
+            "example": "<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+            "code": ""
+          },
+          {
+            "title": "Comments and Formatting",
+            "summary": "Write readable HTML with comments and consistent indentation.",
+            "points": [
+              "Comments are ignored by the browser",
+              "Indent nested elements",
+              "Keep structure easy to scan"
+            ],
+            "example": "<!-- Course hero -->\n<section>...</section>",
+            "code": "<!-- Course hero -->\n<section>...</section>"
+          },
+          {
+            "title": "Paths and File Organization",
+            "summary": "Use relative paths correctly for pages, images and assets.",
+            "points": [
+              "../ moves to a parent directory",
+              "./ refers to the current directory",
+              "Keep assets organized"
+            ],
+            "example": "<img src=\"images/logo.png\" alt=\"NextGen Academy\">",
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 3: Text & Content Elements",
+        "lessons": [
+          {
+            "title": "Headings and Paragraphs",
+            "summary": "Create a clear content hierarchy using h1-h6 and paragraphs.",
+            "points": [
+              "Prefer one clear page topic",
+              "Do not choose headings only for size",
+              "Use paragraphs for normal text"
+            ],
+            "example": "<h1>HTML Course</h1>\n<h2>Module 1</h2>\n<p>Learn HTML step by step.</p>",
+            "code": ""
+          },
+          {
+            "title": "Text Semantics",
+            "summary": "Use strong, em, mark, small, del and ins when the meaning calls for them.",
+            "points": [
+              "strong communicates importance",
+              "em communicates emphasis",
+              "Semantic markup gives content meaning"
+            ],
+            "example": "<p><strong>Important:</strong> Save your work.</p>",
+            "code": ""
+          },
+          {
+            "title": "Line Breaks and Rules",
+            "summary": "Use br for intentional line breaks and hr for thematic breaks.",
+            "points": [
+              "Avoid repeated br elements for layout",
+              "CSS controls spacing",
+              "hr represents a thematic break"
+            ],
+            "example": "<p>Line one<br>Line two</p>",
+            "code": ""
+          },
+          {
+            "title": "Quotes, Code and Preformatted Text",
+            "summary": "Represent quotations and code snippets semantically.",
+            "points": [
+              "blockquote for longer quotations",
+              "q for short inline quotations",
+              "code and pre for code content"
+            ],
+            "example": "<pre><code>console.log(\"Hello\");</code></pre>",
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 4: Attributes & Global Attributes",
+        "lessons": [
+          {
+            "title": "Attribute Syntax",
+            "summary": "Add extra information to elements using name-value pairs.",
+            "points": [
+              "Attributes go in the opening tag",
+              "Quote attribute values",
+              "Different elements support different attributes"
+            ],
+            "example": "<a href=\"/courses\">Courses</a>",
+            "code": ""
+          },
+          {
+            "title": "id and class",
+            "summary": "Use id for a unique element and class for reusable grouping.",
+            "points": [
+              "id values should be unique on a page",
+              "A class can be reused",
+              "CSS and JavaScript commonly use these hooks"
+            ],
+            "example": "<section id=\"hero\" class=\"section featured\">...</section>",
+            "code": ""
+          },
+          {
+            "title": "title, lang and dir",
+            "summary": "Use global attributes to add context and language direction.",
+            "points": [
+              "lang improves language interpretation",
+              "dir supports rtl content",
+              "title can provide supplementary information"
+            ],
+            "example": "<html lang=\"en\">",
+            "code": ""
+          },
+          {
+            "title": "Boolean and Data Attributes",
+            "summary": "Understand attributes such as required, disabled and custom data-* attributes.",
+            "points": [
+              "Boolean attributes are true when present",
+              "data-* stores custom information",
+              "Prefer standard attributes when available"
+            ],
+            "example": "<input required disabled>",
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 5: Links & Navigation",
+        "lessons": [
+          {
+            "title": "Anchor Element and href",
+            "summary": "Create links between pages and resources.",
+            "points": [
+              "Use a for navigation",
+              "href identifies the destination",
+              "Use meaningful link text"
+            ],
+            "example": "<a href=\"about.html\">About NextGen</a>",
+            "code": ""
+          },
+          {
+            "title": "Relative and Absolute URLs",
+            "summary": "Know when to use local paths and full web URLs.",
+            "points": [
+              "Relative URLs suit your own pages",
+              "Absolute URLs identify external resources",
+              "Test links after moving files"
+            ],
+            "example": "<a href=\"../index.html\">Home</a>",
+            "code": ""
+          },
+          {
+            "title": "Page Sections and Anchors",
+            "summary": "Link directly to a section using fragment identifiers.",
+            "points": [
+              "Target ids with #id",
+              "Useful for long pages",
+              "Keep ids descriptive"
+            ],
+            "example": "<a href=\"#projects\">Jump to Projects</a>",
+            "code": ""
+          },
+          {
+            "title": "Navigation Menus",
+            "summary": "Build accessible navigation using nav and lists.",
+            "points": [
+              "nav identifies navigation",
+              "Use clear labels",
+              "Keep repeated navigation consistent"
+            ],
+            "example": "<nav><a href=\"/\">Home</a><a href=\"/courses\">Courses</a></nav>",
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 6: Images & Responsive Media",
+        "lessons": [
+          {
+            "title": "Images with img",
+            "summary": "Add images with source and alternative text.",
+            "points": [
+              "src points to the image",
+              "alt describes meaningful images",
+              "Decorative images can use empty alt text"
+            ],
+            "example": "<img src=\"logo.png\" alt=\"NextGen Academy logo\">",
+            "code": ""
+          },
+          {
+            "title": "Figure and Figcaption",
+            "summary": "Group an image with a caption when the caption belongs to the media.",
+            "points": [
+              "figure groups self-contained media",
+              "figcaption labels the media",
+              "Useful for diagrams and screenshots"
+            ],
+            "example": "<figure><img src=\"campus.jpg\" alt=\"College campus\"><figcaption>VVIT campus</figcaption></figure>",
+            "code": ""
+          },
+          {
+            "title": "Picture and Source",
+            "summary": "Provide different image sources for different conditions.",
+            "points": [
+              "picture can contain source elements",
+              "Useful for art direction",
+              "img remains the fallback"
+            ],
+            "example": "<picture><source media=\"(min-width: 900px)\" srcset=\"hero-large.jpg\"><img src=\"hero.jpg\" alt=\"Learning dashboard\"></picture>",
+            "code": ""
+          },
+          {
+            "title": "Image Best Practices",
+            "summary": "Choose useful alt text, sensible dimensions and optimized assets.",
+            "points": [
+              "Do not put \u201cimage of\u201d in normal alt text",
+              "Keep filenames meaningful",
+              "Optimization also matters for performance"
+            ],
+            "example": "Use descriptive alt text such as \u201cHTML course dashboard\u201d.",
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 7: Lists",
+        "lessons": [
+          {
+            "title": "Unordered Lists",
+            "summary": "Create bullet lists for items without a required order.",
+            "points": [
+              "ul contains list items",
+              "li represents each item",
+              "Great for features and navigation"
+            ],
+            "example": "<ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>",
+            "code": ""
+          },
+          {
+            "title": "Ordered Lists",
+            "summary": "Represent sequences, steps and rankings.",
+            "points": [
+              "ol communicates order",
+              "li is used for each step",
+              "The browser handles numbering"
+            ],
+            "example": "<ol><li>Learn HTML</li><li>Practice</li><li>Build a project</li></ol>",
+            "code": ""
+          },
+          {
+            "title": "Description Lists",
+            "summary": "Represent terms and their descriptions.",
+            "points": [
+              "dl contains terms and descriptions",
+              "dt defines the term",
+              "dd gives its description"
+            ],
+            "example": "<dl><dt>HTML</dt><dd>Web page structure</dd></dl>",
+            "code": ""
+          },
+          {
+            "title": "Nested Lists",
+            "summary": "Combine list types to model hierarchical content.",
+            "points": [
+              "Nest lists inside list items",
+              "Keep nesting meaningful",
+              "Useful for course roadmaps"
+            ],
+            "example": "<ul><li>Frontend<ul><li>HTML</li><li>CSS</li></ul></li></ul>",
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 8: Tables",
+        "lessons": [
+          {
+            "title": "Table Basics",
+            "summary": "Represent genuine tabular data using rows, headers and cells.",
+            "points": [
+              "table contains tabular data",
+              "tr creates a row",
+              "td creates a data cell"
+            ],
+            "example": "<table><tr><td>HTML</td><td>Beginner</td></tr></table>",
+            "code": ""
+          },
+          {
+            "title": "Table Headers and Caption",
+            "summary": "Make tables understandable with th and caption.",
+            "points": [
+              "th identifies headers",
+              "caption names the table",
+              "Use scope where helpful"
+            ],
+            "example": "<table><caption>Course Progress</caption><tr><th>Course</th><th>Progress</th></tr></table>",
+            "code": ""
+          },
+          {
+            "title": "thead, tbody and tfoot",
+            "summary": "Structure larger tables into logical regions.",
+            "points": [
+              "thead contains headers",
+              "tbody contains data",
+              "tfoot can summarize results"
+            ],
+            "example": "<table><thead>...</thead><tbody>...</tbody><tfoot>...</tfoot></table>",
+            "code": ""
+          },
+          {
+            "title": "colspan and rowspan",
+            "summary": "Merge cells when the data model actually needs it.",
+            "points": [
+              "colspan spans columns",
+              "rowspan spans rows",
+              "Avoid using tables for page layout"
+            ],
+            "example": "<td colspan=\"2\">Total</td>",
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 9: Audio, Video & Embeds",
+        "lessons": [
+          {
+            "title": "Audio",
+            "summary": "Embed audio with controls and source elements.",
+            "points": [
+              "controls gives the user playback controls",
+              "source supports fallback formats",
+              "Do not autoplay unexpectedly"
+            ],
+            "example": "<audio controls><source src=\"lesson.mp3\" type=\"audio/mpeg\"></audio>",
+            "code": ""
+          },
+          {
+            "title": "Video",
+            "summary": "Embed educational videos with controls, poster images and sources.",
+            "points": [
+              "poster provides a preview image",
+              "controls improves usability",
+              "Provide meaningful fallback text"
+            ],
+            "example": "<video controls poster=\"lesson.jpg\"><source src=\"lesson.mp4\" type=\"video/mp4\"></video>",
+            "code": ""
+          },
+          {
+            "title": "Iframes",
+            "summary": "Embed external documents or services carefully.",
+            "points": [
+              "iframe embeds another browsing context",
+              "Use a descriptive title",
+              "Only embed trusted content"
+            ],
+            "example": "<iframe title=\"NextGen demo\" src=\"https://example.com\"></iframe>",
+            "code": ""
+          },
+          {
+            "title": "Media Accessibility",
+            "summary": "Make multimedia usable with captions and clear controls.",
+            "points": [
+              "Captions help users who cannot hear audio",
+              "Provide transcripts when useful",
+              "Avoid autoplay with sound"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 10: Containers & Content Grouping",
+        "lessons": [
+          {
+            "title": "Div as a Generic Container",
+            "summary": "Use div when no semantic element fits.",
+            "points": [
+              "div has no special meaning",
+              "Do not use div for everything",
+              "CSS can style grouped content"
+            ],
+            "example": "<div class=\"card\">Course information</div>",
+            "code": ""
+          },
+          {
+            "title": "Span for Inline Content",
+            "summary": "Use span to group a small piece of inline content.",
+            "points": [
+              "span is inline by default",
+              "Useful for styling or scripting hooks",
+              "Do not replace semantic elements unnecessarily"
+            ],
+            "example": "<p>Learn <span class=\"highlight\">HTML</span> today.</p>",
+            "code": ""
+          },
+          {
+            "title": "Block and Inline Thinking",
+            "summary": "Understand how elements participate in document flow before CSS layout.",
+            "points": [
+              "HTML establishes structure",
+              "CSS controls layout",
+              "Do not use HTML tags only to get a visual shape"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Reusable Content Patterns",
+            "summary": "Create consistent cards, sections and wrappers that CSS can later style.",
+            "points": [
+              "Keep markup predictable",
+              "Use classes with clear meaning",
+              "Favor reusable structure"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 11: Semantic HTML5 Layout",
+        "lessons": [
+          {
+            "title": "header and nav",
+            "summary": "Identify page or section introductions and navigation areas.",
+            "points": [
+              "header can appear at page or section level",
+              "nav is for major navigation blocks",
+              "Semantic tags improve document structure"
+            ],
+            "code": ""
+          },
+          {
+            "title": "main, section and article",
+            "summary": "Choose the right semantic container for primary, grouped and independent content.",
+            "points": [
+              "main should represent primary content",
+              "section should normally have a topic",
+              "article can stand on its own"
+            ],
+            "code": ""
+          },
+          {
+            "title": "aside and footer",
+            "summary": "Mark complementary content and closing information.",
+            "points": [
+              "aside is related but not central",
+              "footer can contain copyright or related links",
+              "Semantic regions help assistive technologies"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Build a Semantic Page",
+            "summary": "Combine semantic regions into a real landing page.",
+            "points": [
+              "header \u2192 nav \u2192 main \u2192 sections/articles \u2192 footer",
+              "Use headings inside meaningful regions",
+              "Avoid unnecessary wrapper divs"
+            ],
+            "example": "<header>...</header><main><section><h2>Courses</h2></section></main><footer>...</footer>",
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 12: Forms Fundamentals",
+        "lessons": [
+          {
+            "title": "Form and Label",
+            "summary": "Build forms that connect labels to controls.",
+            "points": [
+              "form groups a submission workflow",
+              "label should identify a control",
+              "for should match input id"
+            ],
+            "example": "<label for=\"email\">Email</label><input id=\"email\" name=\"email\">",
+            "code": ""
+          },
+          {
+            "title": "Text Inputs",
+            "summary": "Collect names, usernames, email addresses and other text values.",
+            "points": [
+              "name identifies submitted data",
+              "type changes browser behavior",
+              "placeholder is a hint, not a label"
+            ],
+            "example": "<input type=\"text\" name=\"fullName\">",
+            "code": ""
+          },
+          {
+            "title": "Textarea, Select and Option",
+            "summary": "Collect longer text and choose from controlled options.",
+            "points": [
+              "textarea is for multi-line text",
+              "select provides options",
+              "option represents one choice"
+            ],
+            "example": "<select name=\"course\"><option>HTML</option><option>CSS</option></select>",
+            "code": ""
+          },
+          {
+            "title": "Buttons",
+            "summary": "Use buttons correctly for submitting, resetting and general actions.",
+            "points": [
+              "submit sends form data",
+              "reset restores initial values",
+              "button is for custom actions"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 13: Form Controls & Validation",
+        "lessons": [
+          {
+            "title": "Radio and Checkbox",
+            "summary": "Collect one choice or multiple independent choices.",
+            "points": [
+              "Radio buttons share a name for one group",
+              "Checkboxes allow multiple choices",
+              "Always provide labels"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Date, Number, File and Search",
+            "summary": "Use specialized input types to improve user experience.",
+            "points": [
+              "Choose the type that matches the data",
+              "Browsers provide useful controls",
+              "Server validation is still required"
+            ],
+            "code": ""
+          },
+          {
+            "title": "required, min, max and length",
+            "summary": "Add native HTML constraints before submission.",
+            "points": [
+              "required prevents empty submission",
+              "min/max constrain numbers",
+              "minlength/maxlength constrain text"
+            ],
+            "code": ""
+          },
+          {
+            "title": "pattern, autocomplete and disabled states",
+            "summary": "Use native attributes to guide input and browser behavior.",
+            "points": [
+              "pattern validates a regular expression",
+              "autocomplete helps repeated forms",
+              "disabled controls are not submitted"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 14: Advanced HTML Elements",
+        "lessons": [
+          {
+            "title": "details and summary",
+            "summary": "Create native expandable sections without JavaScript.",
+            "points": [
+              "summary is the visible control",
+              "details holds expandable content",
+              "Great for FAQs"
+            ],
+            "code": ""
+          },
+          {
+            "title": "dialog",
+            "summary": "Understand the native dialog element for modal-like interfaces.",
+            "points": [
+              "dialog represents a dialog window",
+              "JavaScript controls opening in most cases",
+              "Keep focus and accessibility in mind"
+            ],
+            "code": ""
+          },
+          {
+            "title": "progress and meter",
+            "summary": "Represent progress and scalar measurements.",
+            "points": [
+              "progress shows task completion",
+              "meter shows a value within a known range",
+              "Use the element that matches the meaning"
+            ],
+            "code": ""
+          },
+          {
+            "title": "time, abbr and data",
+            "summary": "Mark machine-readable dates, abbreviations and data values.",
+            "points": [
+              "time can expose datetime",
+              "abbr explains abbreviations",
+              "data can associate values with labels"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 15: Accessibility",
+        "lessons": [
+          {
+            "title": "Heading Hierarchy",
+            "summary": "Create a logical outline so users can understand page structure.",
+            "points": [
+              "Headings communicate hierarchy",
+              "Do not skip levels only for visual size",
+              "Use CSS for visual styling"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Accessible Images and Links",
+            "summary": "Write useful alternative text and link labels.",
+            "points": [
+              "Alt text should convey purpose",
+              "Avoid vague \u201cclick here\u201d links",
+              "Decorative images can have empty alt"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Accessible Forms",
+            "summary": "Make forms easier to understand and complete.",
+            "points": [
+              "Every control needs a label",
+              "Group related controls with fieldset/legend",
+              "Use native controls where possible"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Keyboard and ARIA Basics",
+            "summary": "Understand keyboard access and why native HTML should come before ARIA.",
+            "points": [
+              "Interactive elements must be reachable",
+              "Native buttons and links have built-in behavior",
+              "ARIA supplements semantics; it does not replace HTML"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 16: SEO & Metadata",
+        "lessons": [
+          {
+            "title": "Title and Meta Description",
+            "summary": "Write page metadata that accurately represents the content.",
+            "points": [
+              "Title should be specific",
+              "Description should summarize the page",
+              "Metadata should match visible content"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Semantic Content for SEO",
+            "summary": "Use meaningful headings, sections and links to clarify page topics.",
+            "points": [
+              "Structure helps machines interpret content",
+              "Avoid keyword stuffing",
+              "Quality content matters more than tag tricks"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Canonical and Robots Awareness",
+            "summary": "Understand common crawl-related metadata concepts.",
+            "points": [
+              "Canonical helps consolidate duplicate URLs",
+              "Robots directives communicate crawl preferences",
+              "Use these deliberately"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Social Metadata Basics",
+            "summary": "Know the purpose of common social sharing metadata.",
+            "points": [
+              "Open Graph controls shared previews on many platforms",
+              "Twitter/X cards have their own metadata conventions",
+              "Always provide a useful title and description"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 17: Performance & Best Practices",
+        "lessons": [
+          {
+            "title": "Clean HTML",
+            "summary": "Write maintainable markup that other developers can understand.",
+            "points": [
+              "Indent consistently",
+              "Use semantic elements",
+              "Remove unnecessary wrappers"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Loading and Resource Hints",
+            "summary": "Understand the basics of how resource loading affects page speed.",
+            "points": [
+              "Large images can slow pages",
+              "Use appropriate media formats",
+              "Preload/prefetch should be used intentionally"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Validation and Browser DevTools",
+            "summary": "Find malformed markup and inspect the document tree.",
+            "points": [
+              "Read console errors",
+              "Inspect elements",
+              "Validate your HTML regularly"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Security-Aware Markup",
+            "summary": "Avoid unsafe embedding and understand basic target/rel practices.",
+            "points": [
+              "Only embed trusted content",
+              "Use rel=\"noopener\" with external new-tab links where appropriate",
+              "Never trust client-side validation as security"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 18: Debugging HTML",
+        "lessons": [
+          {
+            "title": "Broken Nesting",
+            "summary": "Recognize incorrect nesting and missing closing tags.",
+            "points": [
+              "Keep parent-child relationships valid",
+              "Use indentation to spot mistakes",
+              "Browser recovery does not mean markup is correct"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Broken Paths",
+            "summary": "Debug missing pages, images and media caused by incorrect paths.",
+            "points": [
+              "Check current file location",
+              "Check filename and extension",
+              "Watch for case sensitivity when deployed"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Form Debugging",
+            "summary": "Inspect controls, names and validation when a form behaves unexpectedly.",
+            "points": [
+              "Every submitted control needs name",
+              "Check required constraints",
+              "Use browser validation messages as clues"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Final HTML Checklist",
+            "summary": "Run a professional checklist before shipping a page.",
+            "points": [
+              "Valid structure",
+              "Semantic regions",
+              "Accessible labels and alt text",
+              "Useful title and metadata",
+              "Working links and assets"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 19: Real-World Mini Projects",
+        "lessons": [
+          {
+            "title": "Project 1: Personal Profile",
+            "summary": "Build a profile page combining headings, links, images, lists and semantic sections.",
+            "points": [
+              "Use semantic sections",
+              "Add an accessible profile image",
+              "Create a contact area"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Project 2: College Timetable",
+            "summary": "Build a structured timetable using proper table semantics.",
+            "points": [
+              "caption the table",
+              "use th for headers",
+              "use thead/tbody appropriately"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Project 3: Registration Form",
+            "summary": "Build a realistic student registration form with native validation.",
+            "points": [
+              "labels for every control",
+              "radio/checkbox/select",
+              "required and length constraints"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Project 4: Multi-page College Site",
+            "summary": "Connect Home, About, Courses, Gallery and Contact pages.",
+            "points": [
+              "consistent navigation",
+              "relative links",
+              "semantic page structure"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 20: Final Project & HTML Mastery",
+        "lessons": [
+          {
+            "title": "Plan the Website",
+            "summary": "Turn requirements into a page map, content hierarchy and semantic structure.",
+            "points": [
+              "Define pages",
+              "Define reusable navigation",
+              "Plan content before coding"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Build the HTML",
+            "summary": "Create a complete educational website using the full HTML toolkit.",
+            "points": [
+              "semantic layout",
+              "forms and tables",
+              "media and accessible content"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Audit and Improve",
+            "summary": "Review accessibility, SEO, validation, paths and maintainability.",
+            "points": [
+              "test keyboard navigation",
+              "check labels and alt text",
+              "validate structure"
+            ],
+            "code": ""
+          },
+          {
+            "title": "HTML Mastery Assessment",
+            "summary": "Complete a final assessment and challenge before moving to CSS.",
+            "points": [
+              "Theory checkpoint",
+              "MCQ assessment",
+              "Coding challenge",
+              "Final project submission"
+            ],
+            "code": ""
+          }
+        ]
+      }
+    ],
+    "cssModules": [
+      {
+        "title": "Module 1: CSS Fundamentals",
+        "lessons": [
+          {
+            "title": "CSS syntax & selectors",
+            "summary": "Learn CSS syntax & selectors through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Inline, internal & external CSS",
+            "summary": "Learn Inline, internal & external CSS through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Cascade and inheritance",
+            "summary": "Learn Cascade and inheritance through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "First responsive card",
+            "summary": "Learn First responsive card through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 2: Selectors & Specificity",
+        "lessons": [
+          {
+            "title": "Element, class & ID selectors",
+            "summary": "Learn Element, class & ID selectors through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Attribute & pseudo-class selectors",
+            "summary": "Learn Attribute & pseudo-class selectors through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Specificity calculation",
+            "summary": "Learn Specificity calculation through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Combinators & nesting strategy",
+            "summary": "Learn Combinators & nesting strategy through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 3: Colors, Units & Typography",
+        "lessons": [
+          {
+            "title": "Color systems & gradients",
+            "summary": "Learn Color systems & gradients through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "px, %, rem, em, vw & vh",
+            "summary": "Learn px, %, rem, em, vw & vh through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Font stacks & text hierarchy",
+            "summary": "Learn Font stacks & text hierarchy through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Readable type scales",
+            "summary": "Learn Readable type scales through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 4: Box Model",
+        "lessons": [
+          {
+            "title": "Content, padding, border & margin",
+            "summary": "Learn Content, padding, border & margin through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "box-sizing",
+            "summary": "Learn box-sizing through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Margin collapse",
+            "summary": "Learn Margin collapse through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Cards, borders & shadows",
+            "summary": "Learn Cards, borders & shadows through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 5: Display & Positioning",
+        "lessons": [
+          {
+            "title": "block, inline & inline-block",
+            "summary": "Learn block, inline & inline-block through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "position: relative/absolute",
+            "summary": "Learn position: relative/absolute through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "fixed & sticky UI",
+            "summary": "Learn fixed & sticky UI through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "z-index & stacking contexts",
+            "summary": "Learn z-index & stacking contexts through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 6: Flexbox",
+        "lessons": [
+          {
+            "title": "Flex container fundamentals",
+            "summary": "Learn Flex container fundamentals through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Main/cross axis",
+            "summary": "Learn Main/cross axis through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Gap, alignment & wrapping",
+            "summary": "Learn Gap, alignment & wrapping through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Navigation and card layouts",
+            "summary": "Learn Navigation and card layouts through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 7: CSS Grid",
+        "lessons": [
+          {
+            "title": "Grid tracks & gaps",
+            "summary": "Learn Grid tracks & gaps through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "grid-template-columns",
+            "summary": "Learn grid-template-columns through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Areas and auto placement",
+            "summary": "Learn Areas and auto placement through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Dashboard and gallery layouts",
+            "summary": "Learn Dashboard and gallery layouts through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 8: Responsive Design",
+        "lessons": [
+          {
+            "title": "Mobile-first CSS",
+            "summary": "Learn Mobile-first CSS through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Media queries",
+            "summary": "Learn Media queries through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Fluid sizing with clamp()",
+            "summary": "Learn Fluid sizing with clamp() through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Responsive navigation & cards",
+            "summary": "Learn Responsive navigation & cards through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 9: Transitions & Animations",
+        "lessons": [
+          {
+            "title": "Transitions",
+            "summary": "Learn Transitions through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Transforms",
+            "summary": "Learn Transforms through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Keyframes",
+            "summary": "Learn Keyframes through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Reduced-motion friendly animation",
+            "summary": "Learn Reduced-motion friendly animation through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 10: Components & Design Systems",
+        "lessons": [
+          {
+            "title": "CSS custom properties",
+            "summary": "Learn CSS custom properties through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Reusable buttons & cards",
+            "summary": "Learn Reusable buttons & cards through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Spacing and radius tokens",
+            "summary": "Learn Spacing and radius tokens through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Component states",
+            "summary": "Learn Component states through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 11: Advanced CSS",
+        "lessons": [
+          {
+            "title": "Pseudo-elements",
+            "summary": "Learn Pseudo-elements through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "CSS functions",
+            "summary": "Learn CSS functions through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Container queries",
+            "summary": "Learn Container queries through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Modern selectors & architecture",
+            "summary": "Learn Modern selectors & architecture through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 12: CSS Projects",
+        "lessons": [
+          {
+            "title": "Portfolio hero",
+            "summary": "Learn Portfolio hero through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Responsive course card grid",
+            "summary": "Learn Responsive course card grid through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Pricing section",
+            "summary": "Learn Pricing section through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Complete NextGen landing page",
+            "summary": "Learn Complete NextGen landing page through a practical NextGen UI task.",
+            "points": [
+              "Understand the syntax and when to use it",
+              "Study a production-style example",
+              "Apply the pattern in a small interface"
+            ],
+            "code": ""
+          }
+        ]
+      }
+    ],
+    "jsModules": [
+      {
+        "title": "Module 1: JavaScript Foundations",
+        "lessons": [
+          {
+            "title": "Runtime & execution",
+            "summary": "Learn Runtime & execution by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Variables with let and const",
+            "summary": "Learn Variables with let and const by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Primitive values",
+            "summary": "Learn Primitive values by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Expressions & statements",
+            "summary": "Learn Expressions & statements by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 2: Variables & Data Types",
+        "lessons": [
+          {
+            "title": "Strings, numbers & booleans",
+            "summary": "Learn Strings, numbers & booleans by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "null & undefined",
+            "summary": "Learn null & undefined by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Type conversion",
+            "summary": "Learn Type conversion by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Template literals",
+            "summary": "Learn Template literals by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 3: Operators & Control Flow",
+        "lessons": [
+          {
+            "title": "Arithmetic & comparison",
+            "summary": "Learn Arithmetic & comparison by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Logical operators",
+            "summary": "Learn Logical operators by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "if / else",
+            "summary": "Learn if / else by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "switch and guard clauses",
+            "summary": "Learn switch and guard clauses by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 4: Functions",
+        "lessons": [
+          {
+            "title": "Function declarations",
+            "summary": "Learn Function declarations by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Parameters & return values",
+            "summary": "Learn Parameters & return values by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Arrow functions",
+            "summary": "Learn Arrow functions by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Scope & closures",
+            "summary": "Learn Scope & closures by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 5: Arrays & Objects",
+        "lessons": [
+          {
+            "title": "Array methods",
+            "summary": "Learn Array methods by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Objects & property access",
+            "summary": "Learn Objects & property access by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Destructuring",
+            "summary": "Learn Destructuring by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Spread and rest",
+            "summary": "Learn Spread and rest by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 6: ES6+ Features",
+        "lessons": [
+          {
+            "title": "let, const & modules",
+            "summary": "Learn let, const & modules by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Optional chaining",
+            "summary": "Learn Optional chaining by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Nullish coalescing",
+            "summary": "Learn Nullish coalescing by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Map, Set and modern syntax",
+            "summary": "Learn Map, Set and modern syntax by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 7: DOM Manipulation",
+        "lessons": [
+          {
+            "title": "Selecting elements",
+            "summary": "Learn Selecting elements by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Changing text & classes",
+            "summary": "Learn Changing text & classes by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Creating elements",
+            "summary": "Learn Creating elements by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Building UI from data",
+            "summary": "Learn Building UI from data by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 8: Events & Forms",
+        "lessons": [
+          {
+            "title": "Event listeners",
+            "summary": "Learn Event listeners by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Event objects",
+            "summary": "Learn Event objects by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Form validation",
+            "summary": "Learn Form validation by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Event delegation",
+            "summary": "Learn Event delegation by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 9: Async JavaScript",
+        "lessons": [
+          {
+            "title": "Call stack & event loop",
+            "summary": "Learn Call stack & event loop by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Promises",
+            "summary": "Learn Promises by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "async / await",
+            "summary": "Learn async / await by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Error handling with try/catch",
+            "summary": "Learn Error handling with try/catch by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 10: Fetch & APIs",
+        "lessons": [
+          {
+            "title": "HTTP basics",
+            "summary": "Learn HTTP basics by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "fetch()",
+            "summary": "Learn fetch() by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "JSON data",
+            "summary": "Learn JSON data by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Loading, error & empty states",
+            "summary": "Learn Loading, error & empty states by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 11: Error Handling & Storage",
+        "lessons": [
+          {
+            "title": "Debugging workflow",
+            "summary": "Learn Debugging workflow by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Console and breakpoints",
+            "summary": "Learn Console and breakpoints by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "localStorage",
+            "summary": "Learn localStorage by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "sessionStorage",
+            "summary": "Learn sessionStorage by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 12: Modules & Tooling",
+        "lessons": [
+          {
+            "title": "export & import",
+            "summary": "Learn export & import by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Module boundaries",
+            "summary": "Learn Module boundaries by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Vite development workflow",
+            "summary": "Learn Vite development workflow by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Production build basics",
+            "summary": "Learn Production build basics by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          }
+        ]
+      },
+      {
+        "title": "Module 13: JavaScript Projects",
+        "lessons": [
+          {
+            "title": "Interactive portfolio",
+            "summary": "Learn Interactive portfolio by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Quiz application",
+            "summary": "Learn Quiz application by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "API-powered dashboard",
+            "summary": "Learn API-powered dashboard by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          },
+          {
+            "title": "Complete frontend capstone",
+            "summary": "Learn Complete frontend capstone by building a focused interactive feature in the NextGen workspace.",
+            "points": [
+              "Understand the JavaScript mental model",
+              "Follow a guided example",
+              "Write and test the feature yourself"
+            ],
+            "code": ""
+          }
+        ]
+      }
+    ]
+  }
+]

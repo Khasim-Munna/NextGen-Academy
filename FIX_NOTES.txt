@@ -1,0 +1,19 @@
+NextGen Academy v3.4 — Frontend Learning Stability Release
+
+The Frontend Development course is now fully bundled and can open without the optional Express API.
+CourseDetail also loads the bundled frontend course directly.
+CourseLearn was rewritten with a simpler, defensive render path:
+- HTML/CSS/JavaScript tracks are always available.
+- Track switching resets cleanly.
+- Every lesson uses the existing topic-specific learning pack.
+- Theory -> 5 MCQs -> Coding Lab -> Review flow is preserved.
+- Coding preview and autocomplete editor are preserved.
+- Progress is saved per track in localStorage.
+- Missing quiz data no longer crashes the page.
+
+Run:
+  npm install
+  npm run dev
+
+Test directly:
+  http://localhost:5173/courses/frontend-complete/learn?track=html

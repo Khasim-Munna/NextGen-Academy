@@ -1,0 +1,12 @@
+NEXTGEN ACADEMY V7 - RUNTIME FIX
+
+Fixed the frontend course startup runtime error:
+  ReferenceError: T is not defined
+
+Root cause:
+getFrontendLessonPack() used T for lessonTheory lookup and returned title before defining it.
+
+Fix:
+Added `const T = clean(title);` at the start of getFrontendLessonPack().
+
+This restores the Course -> Frontend -> HTML/CSS/JavaScript -> Learning Lab flow.

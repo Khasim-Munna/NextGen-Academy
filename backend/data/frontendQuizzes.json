@@ -1,0 +1,23 @@
+[
+  {"id":"html-m1-check","track":"html","title":"HTML Foundations — Knowledge Check","questions":[
+    {"id":"html1","question":"What is the primary purpose of HTML?","options":["To style a webpage","To structure webpage content","To store database records","To run server code"],"correctIndex":1,"explanation":"HTML provides the semantic structure of a webpage."},
+    {"id":"html2","question":"Which element represents the main content of a page?","options":["<aside>","<footer>","<main>","<nav>"],"correctIndex":2,"explanation":"The main element identifies the dominant content of the document."},
+    {"id":"html3","question":"Which attribute provides alternative text for an informative image?","options":["title","alt","src","name"],"correctIndex":1,"explanation":"alt communicates the image's purpose when it cannot be perceived."},
+    {"id":"html4","question":"Which element creates a hyperlink?","options":["<link>","<a>","<href>","<url>"],"correctIndex":1,"explanation":"The anchor element creates navigational links."},
+    {"id":"html5","question":"Which attribute connects a label to an input?","options":["for","bind","target","connect"],"correctIndex":0,"explanation":"label[for] should match the input's id."}
+  ]},
+  {"id":"css-m1-check","track":"css","title":"CSS Foundations — Knowledge Check","questions":[
+    {"id":"css1","question":"What does CSS primarily control?","options":["Document structure","Presentation and layout","Database queries","HTTP routing"],"correctIndex":1,"explanation":"CSS controls presentation, layout, typography, animation and responsive behavior."},
+    {"id":"css2","question":"Which declaration changes an element's text color?","options":["font-color","text-color","color","foreground"],"correctIndex":2,"explanation":"The color property sets the foreground text color."},
+    {"id":"css3","question":"Which layout system is designed for one-dimensional alignment?","options":["Flexbox","Grid","Float","Table"],"correctIndex":0,"explanation":"Flexbox is optimized for one-dimensional row or column layouts."},
+    {"id":"css4","question":"What is the default value of position?","options":["relative","absolute","static","fixed"],"correctIndex":2,"explanation":"Elements are static by default and participate in normal flow."},
+    {"id":"css5","question":"Which feature is commonly used for responsive breakpoints?","options":["@media","@screen","@responsive","@device"],"correctIndex":0,"explanation":"Media queries apply CSS based on viewport and device conditions."}
+  ]},
+  {"id":"js-m1-check","track":"javascript","title":"JavaScript Foundations — Knowledge Check","questions":[
+    {"id":"js1","question":"Which keyword declares a block-scoped variable that can be reassigned?","options":["var","let","const","static"],"correctIndex":1,"explanation":"let creates a block-scoped binding that may be reassigned."},
+    {"id":"js2","question":"Which method selects an element by its id?","options":["document.getId()","document.querySelectorId()","document.getElementById()","document.id()"],"correctIndex":2,"explanation":"getElementById returns the element matching the supplied id."},
+    {"id":"js3","question":"What does === check?","options":["Value after coercion","Strict value and type equality","Only object identity","String formatting"],"correctIndex":1,"explanation":"Strict equality compares value and type without coercion."},
+    {"id":"js4","question":"Which array method creates a new array by transforming every item?","options":["map","forEach","find","reduce"],"correctIndex":0,"explanation":"map returns a new array containing transformed values."},
+    {"id":"js5","question":"Which API is commonly used to make HTTP requests in modern browsers?","options":["fetch","requestHTML","httpBrowser","browser.get"],"correctIndex":0,"explanation":"fetch provides a Promise-based browser API for network requests."}
+  ]}
+]

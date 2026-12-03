@@ -1,0 +1,120 @@
+:root {
+  /* Brand Color Core Palette */
+  --primary-blue: #2563EB;
+  --primary-blue-hover: #1D4ED8;
+  --primary-blue-light: #3B82F6;
+  --primary-blue-subtle: rgba(37, 99, 235, 0.1);
+
+  --accent-cyan: #06B6D4;
+  --accent-cyan-hover: #0891B2;
+  --accent-cyan-light: #0284C7;
+  --accent-cyan-glow: #38BDF8;
+  --accent-cyan-subtle: rgba(6, 182, 212, 0.1);
+
+  --color-success: #10B981;
+  --color-success-bg: rgba(16, 185, 129, 0.12);
+  --color-warning: #F59E0B;
+  --color-warning-bg: rgba(245, 158, 11, 0.12);
+  --color-danger: #EF4444;
+  --color-danger-bg: rgba(239, 68, 68, 0.12);
+  --color-purple: #8B5CF6;
+  --color-purple-bg: rgba(139, 92, 246, 0.12);
+
+  --font-family-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'Fira Code', Consolas, Monaco, monospace;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  --navbar-height: 72px;
+  --container-max-width: 1280px;
+  --container-narrow-width: 1024px;
+}
+
+/* =========================================================
+   LIGHT THEME (DEFAULT / EXCELLENT READABILITY IN WHITE)
+   ========================================================= */
+:root, [data-theme="light"] {
+  --bg-primary: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-card-subtle: #F1F5F9;
+  --bg-elevated: #F8FAFC;
+  --bg-contrast: #0F172A;
+
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+  --text-faint: #94A3B8;
+
+  --border-color: #E2E8F0;
+  --border-hover: #CBD5E1;
+  --border-active: #2563EB;
+
+  --glass-bg: rgba(255, 255, 255, 0.9);
+  --glass-border: rgba(226, 232, 240, 0.9);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 10px 25px -3px rgba(15, 23, 42, 0.08);
+  --shadow-xl: 0 20px 35px -5px rgba(15, 23, 42, 0.12);
+
+  --ide-bg: #F8FAFC;
+  --ide-panel-bg: #FFFFFF;
+  --ide-editor-bg: #0F172A; /* Crisp dark code area with white theory */
+  --ide-editor-text: #F8FAFC;
+  --ide-editor-gutter: #0B1120;
+  --ide-console-bg: #F8FAFC;
+  --ide-console-border: #E2E8F0;
+  --ide-console-text: #0F172A;
+
+  --glow-opacity: 0.15;
+}
+
+/* =========================================================
+   DARK THEME (REFINED NAVY & SLATE)
+   ========================================================= */
+[data-theme="dark"] {
+  --bg-primary: #070B19;
+  --bg-surface: #0B132B;
+  --bg-card: #0F172A;
+  --bg-card-subtle: #1E293B;
+  --bg-elevated: #1E293B;
+  --bg-contrast: #FFFFFF;
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+  --text-faint: #475569;
+
+  --border-color: rgba(255, 255, 255, 0.1);
+  --border-hover: rgba(6, 182, 212, 0.4);
+  --border-active: rgba(37, 99, 235, 0.6);
+
+  --glass-bg: rgba(11, 19, 43, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.1);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 20px 40px rgba(0, 0, 0, 0.6);
+
+  --ide-bg: #070B19;
+  --ide-panel-bg: #0B132B;
+  --ide-editor-bg: #0D1322;
+  --ide-editor-text: #E2E8F0;
+  --ide-editor-gutter: #080D1A;
+  --ide-console-bg: #090E1C;
+  --ide-console-border: rgba(255, 255, 255, 0.1);
+  --ide-console-text: #F8FAFC;
+
+  --glow-opacity: 0.35;
+}

@@ -1,0 +1,488 @@
+[
+  {
+    "id": "two-sum",
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "category": "Arrays & Hashing",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Top Interview 150"
+    ],
+    "acceptance": "52.4%",
+    "solved": false,
+    "description": "Given an array of integers `nums` and an integer `target`, return indices of the two numbers such that they add up to `target`.\n\nYou may assume that each input would have **exactly one solution**, and you may not use the same element twice.",
+    "examples": [
+      {
+        "input": "nums = [2,7,11,15], target = 9",
+        "output": "[0,1]",
+        "explanation": "Because nums[0] + nums[1] == 9, we return [0, 1]."
+      },
+      {
+        "input": "nums = [3,2,4], target = 6",
+        "output": "[1,2]",
+        "explanation": "Because nums[1] + nums[2] == 6, we return [1, 2]."
+      }
+    ],
+    "constraints": [
+      "2 <= nums.length <= 10^4",
+      "-10^9 <= nums[i] <= 10^9",
+      "Only one valid answer exists."
+    ],
+    "starterCode": {
+      "python": "class Solution:\n    def twoSum(self, nums: list[int], target: int) -> list[int]:\n        seen = {}\n        for i, num in enumerate(nums):\n            diff = target - num\n            if diff in seen:\n                return [seen[diff], i]\n            seen[num] = i\n        return []",
+      "cpp": "#include <vector>\n#include <unordered_map>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<int> twoSum(vector<int>& nums, int target) {\n        unordered_map<int, int> seen;\n        for (int i = 0; i < nums.size(); ++i) {\n            int complement = target - nums[i];\n            if (seen.find(complement) != seen.end()) {\n                return {seen[complement], i};\n            }\n            seen[nums[i]] = i;\n        }\n        return {};\n    }\n};",
+      "java": "import java.util.HashMap;\nimport java.util.Map;\n\nclass Solution {\n    public int[] twoSum(int[] nums, int target) {\n        Map<Integer, Integer> map = new HashMap<>();\n        for (int i = 0; i < nums.length; i++) {\n            int complement = target - nums[i];\n            if (map.containsKey(complement)) {\n                return new int[] { map.get(complement), i };\n            }\n            map.put(nums[i], i);\n        }\n        return new int[] {};\n    }\n}",
+      "javascript": "var twoSum = function(nums, target) {\n    const map = new Map();\n    for (let i = 0; i < nums.length; i++) {\n        const diff = target - nums[i];\n        if (map.has(diff)) {\n            return [map.get(diff), i];\n        }\n        map.set(nums[i], i);\n    }\n    return [];\n};"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "input": "[2, 7, 11, 15], 9",
+        "expected": "[0, 1]"
+      },
+      {
+        "id": 2,
+        "input": "[3, 2, 4], 6",
+        "expected": "[1, 2]"
+      }
+    ]
+  },
+  {
+    "id": "valid-parentheses",
+    "title": "Valid Parentheses",
+    "difficulty": "Easy",
+    "category": "Stack",
+    "tags": [
+      "Stack",
+      "String",
+      "Basics"
+    ],
+    "acceptance": "44.8%",
+    "solved": true,
+    "description": "Given a string `s` containing just the characters `'('`, `')'`, `'{'`, `'}'`, `'['` and `']'`, determine if the input string is valid.",
+    "examples": [
+      {
+        "input": "s = \"()\"",
+        "output": "true"
+      },
+      {
+        "input": "s = \"()[]{}\"",
+        "output": "true"
+      }
+    ],
+    "constraints": [
+      "1 <= s.length <= 10^4"
+    ],
+    "starterCode": {
+      "python": "class Solution:\n    def isValid(self, s: str) -> bool:\n        stack = []\n        mapping = {')': '(', '}': '{', ']': '['}\n        for char in s:\n            if char in mapping:\n                top = stack.pop() if stack else '#'\n                if mapping[char] != top:\n                    return False\n            else:\n                stack.append(char)\n        return not stack",
+      "cpp": "#include <string>\n#include <stack>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isValid(string s) {\n        stack<char> st;\n        for (char c : s) {\n            if (c == '(' || c == '{' || c == '[') st.push(c);\n            else {\n                if (st.empty()) return false;\n                char top = st.top();\n                if ((c == ')' && top != '(') || (c == '}' && top != '{') || (c == ']' && top != '[')) return false;\n                st.pop();\n            }\n        }\n        return st.empty();\n    }\n};",
+      "java": "import java.util.Stack;\n\nclass Solution {\n    public boolean isValid(String s) {\n        Stack<Character> stack = new Stack<>();\n        for (char c : s.toCharArray()) {\n            if (c == '(') stack.push(')');\n            else if (c == '{') stack.push('}');\n            else if (c == '[') stack.push(']');\n            else if (stack.isEmpty() || stack.pop() != c) return false;\n        }\n        return stack.isEmpty();\n    }\n}",
+      "javascript": "var isValid = function(s) {\n    const stack = [];\n    const map = { ')': '(', '}': '{', ']': '[' };\n    for (let char of s) {\n        if (!map[char]) {\n            stack.push(char);\n        } else if (stack.pop() !== map[char]) {\n            return false;\n        }\n    }\n    return stack.length === 0;\n};"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "input": "\"()\"",
+        "expected": "true"
+      },
+      {
+        "id": 2,
+        "input": "\"()[]{}\"",
+        "expected": "true"
+      }
+    ]
+  },
+  {
+    "id": "longest-substring-without-repeating",
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Sliding Window"
+    ],
+    "acceptance": "34.6%",
+    "solved": false,
+    "description": "Given a string `s`, find the length of the **longest substring** without repeating characters.",
+    "examples": [
+      {
+        "input": "s = \"abcabcbb\"",
+        "output": "3"
+      },
+      {
+        "input": "s = \"bbbbb\"",
+        "output": "1"
+      }
+    ],
+    "constraints": [
+      "0 <= s.length <= 5 * 10^4"
+    ],
+    "starterCode": {
+      "python": "class Solution:\n    def lengthOfLongestSubstring(self, s: str) -> int:\n        seen = {}\n        left = max_len = 0\n        for right, char in enumerate(s):\n            if char in seen and seen[char] >= left:\n                left = seen[char] + 1\n            seen[char] = right\n            max_len = max(max_len, right - left + 1)\n        return max_len",
+      "cpp": "#include <string>\n#include <unordered_map>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    int lengthOfLongestSubstring(string s) {\n        unordered_map<char, int> seen;\n        int left = 0, max_len = 0;\n        for (int right = 0; right < s.length(); ++right) {\n            if (seen.count(s[right]) && seen[s[right]] >= left) {\n                left = seen[s[right]] + 1;\n            }\n            seen[s[right]] = right;\n            max_len = max(max_len, right - left + 1);\n        }\n        return max_len;\n    }\n};",
+      "java": "import java.util.HashMap;\n\nclass Solution {\n    public int lengthOfLongestSubstring(String s) {\n        HashMap<Character, Integer> seen = new HashMap<>();\n        int left = 0, maxLen = 0;\n        for (int right = 0; right < s.length(); right++) {\n            char c = s.charAt(right);\n            if (seen.containsKey(c) && seen.get(c) >= left) {\n                left = seen.get(c) + 1;\n            }\n            seen.put(c, right);\n            maxLen = Math.max(maxLen, right - left + 1);\n        }\n        return maxLen;\n    }\n}",
+      "javascript": "var lengthOfLongestSubstring = function(s) {\n    let seen = new Map();\n    let left = 0;\n    let maxLen = 0;\n    for (let right = 0; right < s.length; right++) {\n        let char = s[right];\n        if (seen.has(char) && seen.get(char) >= left) {\n            left = seen.get(char) + 1;\n        }\n        seen.set(char, right);\n        maxLen = Math.max(maxLen, right - left + 1);\n    }\n    return maxLen;\n};"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "input": "\"abcabcbb\"",
+        "expected": "3"
+      },
+      {
+        "id": 2,
+        "input": "\"bbbbb\"",
+        "expected": "1"
+      }
+    ]
+  },
+  {
+    "id": "html-web-basics",
+    "title": "Build a Basic HTML Page",
+    "difficulty": "Easy",
+    "category": "Frontend / HTML",
+    "tags": [
+      "HTML5",
+      "Structure",
+      "Beginner"
+    ],
+    "acceptance": "—",
+    "solved": false,
+    "description": "Create a valid HTML5 document containing a page title, one main heading and one paragraph introducing NextGen Academy.",
+    "examples": [
+      {
+        "input": "No input",
+        "output": "A valid HTML page",
+        "explanation": "The browser should render the heading and paragraph without relying on CSS."
+      }
+    ],
+    "constraints": [
+      "Use <!DOCTYPE html>",
+      "Include html, head and body",
+      "Include one h1 and one p"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>NextGen Academy</title>\n</head>\n<body>\n  <!-- Write your solution here -->\n</body>\n</html>"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "input": "HTML structure",
+        "expected": "Valid HTML5 page"
+      },
+      {
+        "id": 2,
+        "input": "Required elements",
+        "expected": "DOCTYPE + html + head + body + h1 + p"
+      }
+    ]
+  },
+  {
+    "id": "html-first-page",
+    "title": "Create Your First HTML Page",
+    "difficulty": "Easy",
+    "category": "Frontend / HTML",
+    "tags": [
+      "HTML5",
+      "Tags",
+      "Beginner"
+    ],
+    "acceptance": "—",
+    "solved": false,
+    "description": "Create a simple NextGen Academy welcome page using a heading, paragraph and a link to the Courses section.",
+    "examples": [
+      {
+        "input": "No input",
+        "output": "Welcome page with a working Courses link"
+      }
+    ],
+    "constraints": [
+      "Use semantic HTML elements where appropriate",
+      "The link must use href"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><title>Welcome</title></head>\n<body>\n  <!-- Add heading, paragraph and Courses link -->\n</body>\n</html>"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "input": "Page content",
+        "expected": "Heading + paragraph + Courses link"
+      }
+    ]
+  },
+  {
+    "id": "html-semantic-text",
+    "title": "Write Semantic Text",
+    "difficulty": "Easy",
+    "category": "Frontend / HTML",
+    "tags": [
+      "HTML5",
+      "Semantics"
+    ],
+    "acceptance": "—",
+    "solved": false,
+    "description": "Create an article with a heading, paragraph, strong important text and emphasized text.",
+    "examples": [
+      {
+        "input": "No input",
+        "output": "Semantic article markup"
+      }
+    ],
+    "constraints": [
+      "Use h1 or h2 for the article heading",
+      "Use strong and em for meaning"
+    ],
+    "starterCode": {
+      "html": "<article>\n  <!-- Build the semantic article -->\n</article>"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "input": "Semantic text",
+        "expected": "article + heading + paragraph + strong + em"
+      }
+    ]
+  },
+  {
+    "id": "html-links",
+    "title": "Build Navigation Links",
+    "difficulty": "Easy",
+    "category": "Frontend / HTML",
+    "tags": [
+      "Links",
+      "Navigation"
+    ],
+    "acceptance": "—",
+    "solved": false,
+    "description": "Build a navigation block with Home, Courses and Contact links.",
+    "examples": [
+      {
+        "input": "No input",
+        "output": "Three navigation links"
+      }
+    ],
+    "constraints": [
+      "Use nav",
+      "Use anchor elements with href"
+    ],
+    "starterCode": {
+      "html": "<nav>\n  <!-- Add Home, Courses and Contact -->\n</nav>"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "input": "Navigation",
+        "expected": "3 working anchor elements"
+      }
+    ]
+  },
+  {
+    "id": "html-images",
+    "title": "Add an Accessible Image",
+    "difficulty": "Easy",
+    "category": "Frontend / HTML",
+    "tags": [
+      "Images",
+      "Accessibility"
+    ],
+    "acceptance": "—",
+    "solved": false,
+    "description": "Add an image to a profile card with a meaningful alt attribute and a caption using figure.",
+    "examples": [
+      {
+        "input": "profile.jpg",
+        "output": "Image with accessible alternative text and caption"
+      }
+    ],
+    "constraints": [
+      "Use figure",
+      "Use img with alt",
+      "Use figcaption"
+    ],
+    "starterCode": {
+      "html": "<figure>\n  <!-- Add img and figcaption -->\n</figure>"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "input": "Image structure",
+        "expected": "figure + img alt + figcaption"
+      }
+    ]
+  },
+  {
+    "id": "html-table",
+    "title": "Create a Course Progress Table",
+    "difficulty": "Medium",
+    "category": "Frontend / HTML",
+    "tags": [
+      "Tables",
+      "Semantics"
+    ],
+    "acceptance": "—",
+    "solved": false,
+    "description": "Create a course progress table with a caption, header row and at least two student rows.",
+    "examples": [
+      {
+        "input": "HTML 80%, CSS 45%",
+        "output": "Accessible course table"
+      }
+    ],
+    "constraints": [
+      "Use caption",
+      "Use th for headers",
+      "Use thead and tbody"
+    ],
+    "starterCode": {
+      "html": "<table>\n  <!-- Build the table -->\n</table>"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "input": "Course progress",
+        "expected": "caption + thead + tbody + th + td"
+      }
+    ]
+  },
+  {
+    "id": "html-form",
+    "title": "Build a Student Registration Form",
+    "difficulty": "Medium",
+    "category": "Frontend / HTML",
+    "tags": [
+      "Forms",
+      "Inputs"
+    ],
+    "acceptance": "—",
+    "solved": false,
+    "description": "Create a student registration form with name, email, course selection, message and submit button.",
+    "examples": [
+      {
+        "input": "Student data",
+        "output": "Structured registration form"
+      }
+    ],
+    "constraints": [
+      "Every input needs a label",
+      "Use name attributes",
+      "Use a submit button"
+    ],
+    "starterCode": {
+      "html": "<form>\n  <!-- Build the registration form -->\n</form>"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "input": "Registration",
+        "expected": "labelled form controls + submit"
+      }
+    ]
+  },
+  {
+    "id": "html-form-validation",
+    "title": "Add Native Form Validation",
+    "difficulty": "Medium",
+    "category": "Frontend / HTML",
+    "tags": [
+      "Forms",
+      "Validation"
+    ],
+    "acceptance": "—",
+    "solved": false,
+    "description": "Improve a registration form by adding required, email and length constraints.",
+    "examples": [
+      {
+        "input": "Invalid empty form",
+        "output": "Browser validation prevents submission"
+      }
+    ],
+    "constraints": [
+      "Use required",
+      "Use email input type",
+      "Use minlength or maxlength"
+    ],
+    "starterCode": {
+      "html": "<form>\n  <label for=\"email\">Email</label>\n  <input id=\"email\" name=\"email\" type=\"email\">\n  <button type=\"submit\">Register</button>\n</form>"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "input": "Validation",
+        "expected": "Native validation attributes present"
+      }
+    ]
+  },
+  {
+    "id": "html-semantic-page",
+    "title": "Build a Semantic Landing Page",
+    "difficulty": "Medium",
+    "category": "Frontend / HTML",
+    "tags": [
+      "Semantic HTML",
+      "Layout"
+    ],
+    "acceptance": "—",
+    "solved": false,
+    "description": "Build a landing page using header, nav, main, section, article and footer.",
+    "examples": [
+      {
+        "input": "No input",
+        "output": "Semantic educational landing page"
+      }
+    ],
+    "constraints": [
+      "Use semantic regions",
+      "Add headings inside content sections"
+    ],
+    "starterCode": {
+      "html": "<!-- Build the complete semantic page -->"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "input": "Page regions",
+        "expected": "header + nav + main + section/article + footer"
+      }
+    ]
+  },
+  {
+    "id": "html-final-project",
+    "title": "HTML Final Challenge: NextGen Course Page",
+    "difficulty": "Hard",
+    "category": "Frontend / HTML",
+    "tags": [
+      "HTML5",
+      "Project",
+      "Accessibility",
+      "SEO"
+    ],
+    "acceptance": "—",
+    "solved": false,
+    "description": "Build a complete NextGen Academy course page with metadata, navigation, course sections, learning outcomes, table, enrollment form and footer.",
+    "examples": [
+      {
+        "input": "No input",
+        "output": "Complete accessible course page"
+      }
+    ],
+    "constraints": [
+      "Use semantic HTML",
+      "Include title and meta description",
+      "Include an accessible form",
+      "Include at least one table and list"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>NextGen Course</title>\n</head>\n<body>\n  <!-- Build your final project -->\n</body>\n</html>"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "input": "Final project",
+        "expected": "Semantic, accessible and structured course page"
+      }
+    ]
+  }
+]
